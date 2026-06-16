@@ -1,0 +1,4 @@
+interface:
+  display_name: "Native Communication"
+  short_description: "Translate meaning into natural, context-aware language"
+  default_prompt: "Use $native-communication to understand this message or draft a natural response."
